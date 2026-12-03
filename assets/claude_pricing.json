@@ -336,6 +336,7 @@
     "supports_pdf_input": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
+    "default_reasoning_effort": "medium",
     "supports_response_schema": true,
     "supports_sampling_params": false,
     "supports_tool_choice": true,
@@ -747,6 +748,7 @@
     "supports_pdf_input": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
+    "default_reasoning_effort": "medium",
     "supports_response_schema": true,
     "supports_sampling_params": false,
     "supports_tool_choice": true,
@@ -937,6 +939,7 @@
     "supports_tool_schema_defs": true
   },
   "anthropic.claude-sonnet-5-5": {
+    "supports_between_tools_thinking": true,
     "bedrock_converse_supports_strict_tools": false,
     "cache_creation_input_token_cost": 2.5e-06,
     "cache_creation_input_token_cost_above_1hr": 4e-06,
@@ -1234,6 +1237,7 @@
     "supports_pdf_input": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
+    "default_reasoning_effort": "medium",
     "supports_response_schema": true,
     "supports_sampling_params": false,
     "supports_tool_choice": true,
@@ -1752,6 +1756,7 @@
     "supports_assistant_prefill": false,
     "supports_computer_use": true,
     "supports_function_calling": true,
+    "supports_per_turn_effort": true,
     "supports_pdf_input": true,
     "supports_prompt_caching": true,
     "supports_thinking_cache_preservation": true,
@@ -1805,6 +1810,7 @@
     "supports_pdf_input": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
+    "default_reasoning_effort": "medium",
     "supports_response_schema": true,
     "supports_native_structured_output": true,
     "supports_sampling_params": false,
@@ -2025,6 +2031,7 @@
     "source": "https://platform.claude.com/docs/en/about-claude/pricing"
   },
   "claude-sonnet-5-5": {
+    "supports_between_tools_thinking": true,
     "supports_low_reasoning_effort": true,
     "supports_anthropic_compaction": true,
     "cache_creation_input_token_cost": 2.5e-06,
