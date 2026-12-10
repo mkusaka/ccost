@@ -6031,6 +6031,8 @@
     "supports_vision": true
   },
   "moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 6e-07,
     "input_cost_per_token_batches": 3e-07,
     "input_cost_per_token_flex": 3e-07,
