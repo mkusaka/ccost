@@ -75,8 +75,7 @@ jobs:
               --title "$TITLE" \
               --body-file "$BODY_FILE" \
               --base main \
-              --head "$BRANCH" \
-              --reviewer "mkusaka"
+              --head "$BRANCH"
 
             PR_NUMBER="$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')"
           fi
