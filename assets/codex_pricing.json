@@ -1746,7 +1746,9 @@
     "cache_creation_input_token_cost_above_12hr": 5e-07,
     "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 1e-06,
     "cache_creation_input_token_cost_above_12hr_above_272k_tokens_flex": 5e-07,
+    "cache_creation_input_token_cost_above_12hr_above_272k_tokens_priority": 1e-06,
     "cache_creation_input_token_cost_above_12hr_flex": 2.5e-07,
+    "cache_creation_input_token_cost_above_12hr_priority": 5e-07,
     "cache_creation_input_token_cost_above_272k_tokens": 5e-07,
     "cache_creation_input_token_cost_above_272k_tokens_flex": 2.5e-07,
     "cache_creation_input_token_cost_priority": 5e-07,
@@ -1815,7 +1817,9 @@
     "cache_creation_input_token_cost_above_12hr": 5e-07,
     "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 1e-06,
     "cache_creation_input_token_cost_above_12hr_above_272k_tokens_flex": 5e-07,
+    "cache_creation_input_token_cost_above_12hr_above_272k_tokens_priority": 1e-06,
     "cache_creation_input_token_cost_above_12hr_flex": 2.5e-07,
+    "cache_creation_input_token_cost_above_12hr_priority": 5e-07,
     "cache_creation_input_token_cost_above_272k_tokens": 5e-07,
     "cache_creation_input_token_cost_above_272k_tokens_flex": 2.5e-07,
     "cache_creation_input_token_cost_priority": 5e-07,
@@ -2293,6 +2297,7 @@
       "image"
     ],
     "supports_function_calling": false,
+    "gemini_supports_media_resolution": true,
     "supports_prompt_caching": true,
     "supports_response_schema": true,
     "supports_system_messages": true,
@@ -2342,6 +2347,7 @@
       "image"
     ],
     "supports_function_calling": false,
+    "gemini_supports_media_resolution": true,
     "supports_prompt_caching": true,
     "supports_response_schema": true,
     "supports_system_messages": true,
@@ -2401,6 +2407,7 @@
       "image"
     ],
     "supports_function_calling": false,
+    "gemini_supports_media_resolution": false,
     "supports_prompt_caching": false,
     "supports_response_schema": false,
     "supports_system_messages": true,
@@ -2464,6 +2471,7 @@
       "image"
     ],
     "supports_function_calling": false,
+    "gemini_supports_media_resolution": false,
     "supports_prompt_caching": true,
     "supports_response_schema": false,
     "supports_system_messages": true,
@@ -7861,6 +7869,7 @@
       "/v1/batch"
     ],
     "supports_logprobs": false,
+    "gemini_supports_media_resolution": true,
     "supports_reasoning": false,
     "gemini_supports_function_call_id": true,
     "gemini_supports_penalty_parameters": false,
@@ -7889,6 +7898,7 @@
     "output_cost_per_token": 1.2e-05,
     "output_cost_per_token_priority": 2.16e-05,
     "output_cost_per_token_batches": 6e-06,
+    "gemini_supports_media_resolution": true,
     "supports_reasoning": false,
     "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
     "supported_endpoints": [
