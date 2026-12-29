@@ -5104,7 +5104,6 @@
     },
     "supported_endpoints": [
       "/v1/chat/completions",
-      "/v1/batch",
       "/v1/responses"
     ],
     "supported_modalities": [
